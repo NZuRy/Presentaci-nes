@@ -5,6 +5,7 @@ Formato: Marp (markdown de diapositivas). 22 diapositivas según instrucciones d
 Valores conforme al informe: 29,34 kW totales (IN = 51,24 A), TDA Superm. 12,31 kW propia
 / 20,14 kW acumulada / IN 35,17 A, Vp = 1,72% (6,54 V), Icc = 12x51,24 = 0,615 kA,
 Smín = 5,12 mm2 (cable 35 mm2), Rg = 10,25 Ohm.
+Superficie total: 696,6 m2 (suma de los recintos del informe).
 Economía: $5.520.320 materiales + $5.500.000 clima = $11.020.320 (informe);
 + $4.992.000 mano de obra (312 HH) = $16.012.320 total presentación.
 -->
@@ -25,7 +26,7 @@ Duoc UC — Diciembre 2026
 | Ficha técnica resumen | |
 | :-: | :-: |
 | Ubicación | Collipulli, Región de La Araucanía |
-| Superficie total | 660,6 m² (6 áreas funcionales) |
+| Superficie total | 696,6 m² (6 áreas funcionales) |
 | Tensión / Frecuencia | 380 / 220 V Trifásico — 50 Hz |
 | Potencia instalada | 29,34 kW (IN = 51,24 A) |
 | Climatización bodega | 10,5 HP Trifásico (17 °C) |
@@ -38,7 +39,7 @@ Duoc UC — Diciembre 2026
 
 Estructura integral de la memoria técnica, normativa SEC y evaluación económica
 
-1. **Descripción y Alcance del Proyecto** — Emplazamiento en Collipulli, superficie total (660,6 m²) y requerimientos térmicos.
+1. **Descripción y Alcance del Proyecto** — Emplazamiento en Collipulli, superficie total (696,6 m²) y requerimientos térmicos.
 2. **Zonificación y Arquitectura en Cascada** — Distribución de 6 áreas funcionales y topología trifásica 380/220 V.
 3. **Normativa SEC Aplicada (Pliegos RIC)** — Cumplimiento técnico de los Pliegos RIC N° 02, 03, 04, 05, 06, 07 y 10.
 4. **Metodología y Cálculo Lumínico** — Método de los lúmenes, índice de local (K), factor de utilización y verificación lux.
@@ -55,7 +56,7 @@ Estructura integral de la memoria técnica, normativa SEC y evaluación económi
 
 Emplazamiento real en Collipulli, Región de La Araucanía, y parámetros operativos base
 
-- **Superficie Total Proyectada:** Bodega, sala de ventas y áreas anexas — 660,6 m².
+- **Superficie Total Proyectada:** Bodega, sala de ventas y áreas anexas — 696,6 m².
 - **Temperatura de Diseño Bodega:** Climatización industrial con compresor 10,5 HP (17 °C).
 - **Red Baja Tensión Trifásica:** 50 Hz | cos φ = 0,87 | Potencia: 29,34 kW.
 
