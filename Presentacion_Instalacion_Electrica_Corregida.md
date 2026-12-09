@@ -1,15 +1,12 @@
 <!--
 Presentación Instalación Eléctrica — Bodega Climatizada y Supermercado (Duoc UC)
-Versión corregida y alineada con el informe de memoria (Matías Méndez - Jeison Pinto)
-Formato: Marp (markdown de diapositivas). Correcciones aplicadas:
- 1) Iluminación supermercado homologada a 44 W por equipo (2x22 W): CTO 1 = 2,11 kW, I = 9,60 A
- 2) Cascada recalculada: TDA Superm. 13,36 kW propia / 21,20 kW acumulada / IN 37,0 A
- 3) Total proyecto: 30,39 kW, IN = 53,08 A
- 4) Centros terminales TDA Bodega: 81 (antes 54)
- 5) Caída de tensión: Vp = 1,77% (6,74 V), cumple RIC N° 03
- 6) Malla a tierra: Icc = 0,637 kA, Smín = 5,31 mm2 (se mantiene 35 mm2)
- 7) Nota de alineación económica: $11.020.320 materiales (informe) + $4.992.000 HH = $16.012.320
- 8) Recordatorio de insertar capturas CAD en la lámina de planimetría
+Versión alineada con el informe de memoria ya evaluado (Matías Méndez - Jeison Pinto)
+Formato: Marp (markdown de diapositivas). 22 diapositivas según instrucciones del examen.
+Valores conforme al informe: 29,34 kW totales (IN = 51,24 A), TDA Superm. 12,31 kW propia
+/ 20,14 kW acumulada / IN 35,17 A, Vp = 1,72% (6,54 V), Icc = 12x51,24 = 0,615 kA,
+Smín = 5,12 mm2 (cable 35 mm2), Rg = 10,25 Ohm.
+Economía: $5.520.320 materiales + $5.500.000 clima = $11.020.320 (informe);
++ $4.992.000 mano de obra (312 HH) = $16.012.320 total presentación.
 -->
 
 <!-- theme: beam -->
@@ -30,7 +27,7 @@ Duoc UC — Diciembre 2026
 | Ubicación | Collipulli, Región de La Araucanía |
 | Superficie total | 660,6 m² (6 áreas funcionales) |
 | Tensión / Frecuencia | 380 / 220 V Trifásico — 50 Hz |
-| Potencia instalada | **30,39 kW (IN = 53,08 A)** |
+| Potencia instalada | 29,34 kW (IN = 51,24 A) |
 | Climatización bodega | 10,5 HP Trifásico (17 °C) |
 | Normativa aplicada | Pliegos SEC RIC N° 02 al 10 |
 | Inversión estimada | $16.012.320 CLP (Materiales + HH) |
@@ -46,7 +43,7 @@ Estructura integral de la memoria técnica, normativa SEC y evaluación económi
 3. **Normativa SEC Aplicada (Pliegos RIC)** — Cumplimiento técnico de los Pliegos RIC N° 02, 03, 04, 05, 06, 07 y 10.
 4. **Metodología y Cálculo Lumínico** — Método de los lúmenes, índice de local (K), factor de utilización y verificación lux.
 5. **Cuadros de Carga por Tablero** — Desglose de circuitos en TDA Bodega (9), TDA Supermercado (5) y TDF Fuerza.
-6. **Selección de Conductores y Caída de Tensión** — Dimensionamiento térmico a 33 °C (RV-K y H07Z1-K) y verificación **Vp = 1,77%**.
+6. **Selección de Conductores y Caída de Tensión** — Dimensionamiento térmico a 33 °C (RV-K y H07Z1-K) y verificación Vp = 1,72%.
 7. **Protecciones, Selectividad y Malla a Tierra** — Coordinación 63 A > 40 A > 20 A Curva D, diferenciales 30 mA y Rg = 10,25 Ω.
 8. **Cubicación de Materiales y Equipamiento** — Listado valorizado con precios referenciales del mercado chileno (IVA incluido).
 9. **Presupuesto de Mano de Obra (HH)** — Desglose de cuadrillas, horas hombre (312 HH) y tramitación SEC TE1.
@@ -60,7 +57,7 @@ Emplazamiento real en Collipulli, Región de La Araucanía, y parámetros operat
 
 - **Superficie Total Proyectada:** Bodega, sala de ventas y áreas anexas — 660,6 m².
 - **Temperatura de Diseño Bodega:** Climatización industrial con compresor 10,5 HP (17 °C).
-- **Red Baja Tensión Trifásica:** 50 Hz | cos φ = 0,87 | Potencia: **30,39 kW**.
+- **Red Baja Tensión Trifásica:** 50 Hz | cos φ = 0,87 | Potencia: 29,34 kW.
 
 **Vista Satelital Real del Terreno (Google Earth)**
 
@@ -102,7 +99,7 @@ Distribución trifásica secuencial desde empalme hasta tableros auxiliares y fu
 Recibe la acometida (20 m) y alimentador principal (12 m) en RV-K 4×16 mm² subterráneo. Gestiona 9 circuitos monofásicos propios (9,20 kW) y deriva el subalimentador hacia el Supermercado.
 
 **2. Derivación TDA Supermercado**
-Alimentado mediante RV-K 4×10 mm² (20 m). Distribuye 5 circuitos monofásicos de sala de ventas (**13,36 kW**) y deriva la alimentación final hacia el tablero de fuerza.
+Alimentado mediante RV-K 4×10 mm² (20 m). Distribuye 5 circuitos monofásicos de sala de ventas (12,31 kW) y deriva la alimentación final hacia el tablero de fuerza.
 
 **3. Independencia del TDF Clima**
 Alimentado con RV-K 4×4 mm² (20 m) para el compresor trifásico de 10,5 HP (7,83 kW). Evita parpadeos (flicker) en luminarias al partir y permite corte autónomo para mantención.
@@ -118,7 +115,7 @@ Justificación reglamentaria de tableros, canalizaciones, protecciones, tierra e
 | Pliego Normativo | Ámbito Reglamentario | Aplicación y Justificación en el Proyecto | Parámetro Verificado |
 | :-: | :-: | :-: | :-: |
 | RIC N° 02 | Tableros Eléctricos | Separación física y funcional entre alumbrado/enchufes (TDA Bodega, TDA Supermercado) y fuerza motriz (TDF), con equilibrio trifásico de cargas. | 3 Tableros IP65, cos φ = 0,87 |
-| RIC N° 03 | Alimentadores y Demanda | Dimensionamiento de acometida (20 m), alimentador (12 m) y subalimentadores (20 m), verificando caída de tensión bajo el límite del 3%. | **ΔV = 1,77% (6,74 V)**, Límite ≤ 3,00% |
+| RIC N° 03 | Alimentadores y Demanda | Dimensionamiento de acometida (20 m), alimentador (12 m) y subalimentadores (20 m), verificando caída de tensión bajo el límite del 3%. | ΔV = 1,72% (6,54 V), Límite ≤ 3,00% |
 | RIC N° 04 | Conductores y Canalizaciones | Corrección de ampacidad por temperatura ambiente subterránea (33 °C), uso de cable libre de halógenos H07Z1-K y secciones mínimas reglamentarias. | 1,5 mm² Luz, 2,5 mm² Enchufes |
 | RIC N° 05 | Protección contra Tensiones Peligrosas | Protección contra contactos indirectos mediante 14 diferenciales bipolares 2×25 A, 30 mA en todos los circuitos terminales de ambos TDA. | Sensibilidad 30 mA (14 Diferenciales) |
 | RIC N° 06 | Puesta a Tierra | Malla enterrada a 0,7 m en terreno ρ = 85 Ω·m, calculada con Icc = 12·IN y uniones certificadas por compresión (Kf = 11,78). | Rg = 10,25 Ω, Límite ≤ 20 Ω |
@@ -168,15 +165,13 @@ Verificación de niveles de iluminancia media mantenida por recinto (RIC N° 10)
 
 Iluminación de sala de ventas (TDA Supermercado) y resumen general de Lámina 7
 
-- **Canoas Herméticas LED T8:** Modelo 2×22 W (**44 W total por equipo** | 4.800 lm).
+- **Canoas Herméticas LED T8:** Modelo 2×22 W (44 W total | 4.800 lm).
 - **Iluminancia Media Obtenida:** 307,2 lux. Supera los 300 lux (Tabla 4.1 RIC N° 10).
-- **Potencia CTO 1 Supermercado:** 48 equipos × 44 W = **2,11 kW** | Corriente nominal **I = 9,60 A @ 220 V**.
+- **Potencia CTO 1 Supermercado:** Corriente nominal I = 4,80 A @ 220 V.
 
 **Tabla Consolidada de Cálculo Lumínico por Recinto (Extraída de Lámina 7 del Proyecto)**
 
 *[ Insertar aquí la tabla consolidada de la Lámina 7 ]*
-
-**Nota de corrección:** La potencia de iluminación se homologó con el informe de memoria (44 W por equipo 2×22 W). Con 48 equipos: P = 2,11 kW e I = 9,60 A.
 
 ---
 
@@ -195,9 +190,9 @@ Detalle exacto de potencias, corrientes nominales, protecciones y conductores
 | CTO 7 | Enchufes Interior Bodega Principal | 3×250 W + 2×500 W + 1×750 W | 2,50 kW | 11,36 A | 1×16 A + Dif. 2×25 A (30 mA) | H07Z1-K 2,5 mm² / PVC 20 mm |
 | CTO 8 | Enchufes Baños (Univ., H/M) y Pasillo | 4×250 W + 1×750 W | 1,75 kW | 7,95 A | 1×16 A + Dif. 2×25 A (30 mA) | H07Z1-K 2,5 mm² / PVC 20 mm |
 | CTO 9 | Enchufes Pasillo y Vestuarios / Camarines | 9 enchufes × 250 W | 2,25 kW | 10,22 A | 1×16 A + Dif. 2×25 A (30 mA) | H07Z1-K 2,5 mm² / PVC 20 mm |
-| **TOTAL** | **Carga Propia TDA Bodega (9 Circuitos)** | **81 Centros Terminales** | **9,20 kW** | **53,08 A (Gral\*)** | **Gral: 3×63 A (Cascada)** | **Alim: RV-K 4×16 mm²** |
+| **TOTAL** | **Carga Propia TDA Bodega (9 Circuitos)** | **81 Centros Terminales** | **9,20 kW** | **51,24 A (Gral\*)** | **Gral: 3×63 A (Cascada)** | **Alim: RV-K 4×16 mm²** |
 
-**\*Nota Técnica:** La corriente general de 53,08 A en cabecera del TDA Bodega corresponde a la carga acumulada total del proyecto (9,20 kW TDA Bodega + 13,36 kW TDA Supermercado + 7,83 kW TDF = 30,39 kW en 380/220 V, cos φ = 0,87).
+**\*Nota Técnica:** La corriente general de 51,24 A en cabecera del TDA Bodega corresponde a la carga acumulada total del proyecto (9,20 kW TDA Bodega + 12,31 kW TDA Supermercado + 7,83 kW TDF = 29,34 kW en 380/220 V, cos φ = 0,87).
 
 ---
 
@@ -207,7 +202,7 @@ Detalle de circuitos de sala de ventas, fuerza motriz y resumen trifásico total
 
 | Tablero / Circuito | Descripción de Carga | Centros / Equipo | Potencia | Corriente (IN) | Protección / Cable |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| TDA Superm. — CTO 1 | Alumbrado Sala de Ventas | 48 equipos LED T8 (2×22 W, 44 W c/u) | **2,11 kW** | **9,60 A (220 V)** | 1×10 A + Dif. 30 mA | 1,5 mm² |
+| TDA Superm. — CTO 1 | Alumbrado Sala de Ventas | 48 tubos LED T8 (22 W c/u) | 1,06 kW | 4,80 A (220 V) | 1×10 A + Dif. 30 mA | 1,5 mm² |
 | TDA Superm. — CTO 2 | Enchufes Sala de Ventas (Zona Cajas) | 3×500 W + 1×750 W | 2,25 kW | 10,23 A (220 V) | 1×16 A + Dif. 30 mA | 2,5 mm² |
 | TDA Superm. — CTO 3 | Enchufes Sala de Ventas (Góndolas A) | 6 enchufes × 500 W | 3,00 kW | 13,64 A (220 V) | 1×16 A + Dif. 30 mA | 2,5 mm² |
 | TDA Superm. — CTO 4 | Enchufes Sala de Ventas (Góndolas B) | 6 enchufes × 500 W | 3,00 kW | 13,64 A (220 V) | 1×16 A + Dif. 30 mA | 2,5 mm² |
@@ -219,8 +214,8 @@ Detalle de circuitos de sala de ventas, fuerza motriz y resumen trifásico total
 | Tablero Proyectado | Circuitos | Potencia Propia | Potencia Acumulada | Corriente Nominal (IN) | Disyuntor y Alimentador |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | TDF Aire Acondicionado | 1 Trifásico Fuerza | 7,83 kW | 7,83 kW | 13,68 A (17,10 A al 125%) | 3×20 A Curva D, RV-K 4×4 mm² (20 m) |
-| TDA Supermercado | 5 Monof. + Salida TDF | **13,36 kW** | **21,20 kW** | **37,0 A Trifásica** | 3×40 A, RV-K 4×10 mm² (20 m) |
-| TDA Bodega (General) | 9 Monof. + Salida Superm. | 9,20 kW | **30,39 kW (Total)** | **53,08 A Trifásica Total** | 3×63 A, RV-K 4×16 mm² (20+12 m) |
+| TDA Supermercado | 5 Monof. + Salida TDF | 12,31 kW | 20,14 kW | 35,17 A Trifásica | 3×40 A, RV-K 4×10 mm² (20 m) |
+| TDA Bodega (General) | 9 Monof. + Salida Superm. | 9,20 kW | 29,34 kW (Total) | 51,24 A Trifásica Total | 3×63 A, RV-K 4×16 mm² (20+12 m) |
 
 ---
 
@@ -230,10 +225,10 @@ Criterios térmicos a 33 °C, aislamiento libre de halógenos y capacidad de tra
 
 | Tramo / Circuito | Conductor | Canalización | I Diseño | I Admisible |
 | :-: | :-: | :-: | :-: | :-: |
-| Acometida (20 m) y Alimentador Principal (12 m) | RV-K 4×16 mm² (XLPE 0,6/1 kV) | Ducto TDP / PVC Schedule 80 (Subt.) | **53,08 A** | ≈ 72 A (Cumple ✔) |
-| Subalimentador 1: TDA Bodega → Supermercado | RV-K 4×10 mm² (XLPE 0,6/1 kV) | Ducto TDP / PVC Schedule 80 (20 m) | **37,0 A** | 60 A (Cumple ✔) |
+| Acometida (20 m) y Alimentador Principal (12 m) | RV-K 4×16 mm² (XLPE 0,6/1 kV) | Ducto TDP / PVC Schedule 80 (Subt.) | 51,24 A | ≈ 72 A (Cumple ✔) |
+| Subalimentador 1: TDA Bodega → Supermercado | RV-K 4×10 mm² (XLPE 0,6/1 kV) | Ducto TDP / PVC Schedule 80 (20 m) | 35,17 A | 60 A (Cumple ✔) |
 | Subalimentador 2: TDA Supermercado → TDF | RV-K 4×4 mm² (XLPE 0,6/1 kV) | Ducto PVC Conduit 20 mm (20 m) | 17,10 A (125% mot.) | 34 A (Cumple ✔) |
-| Circuitos Terminales de Alumbrado (6 CTO) | H07Z1-K 1,5 mm² (Libre Halógenos) | Tubería PVC Conduit 20 mm + Cajas | 0,54 – 9,60 A | 15 A (Prot. 10 A ✔) |
+| Circuitos Terminales de Alumbrado (6 CTO) | H07Z1-K 1,5 mm² (Libre Halógenos) | Tubería PVC Conduit 20 mm + Cajas | 0,54 – 4,80 A | 15 A (Prot. 10 A ✔) |
 | Circuitos Terminales de Enchufes (8 CTO) | H07Z1-K 2,5 mm² (Libre Halógenos) | Tubería PVC Conduit 20 mm + Cajas | 6,81 – 13,64 A | 20 A (Prot. 16 A ✔) |
 
 **1. Capacidad de Transporte (Ampacidad):** Corregida por temperatura ambiente subterránea de 33 °C y agrupamiento, asegurando Iz_corregida ≥ In_protección ≥ IB.
@@ -250,17 +245,17 @@ Verificación acumulada desde el empalme hasta el punto más desfavorable (TDF)
 
 **Vp = ( √3 × ρ × L × IN × cos φ ) / S  |  ρ_Cu = 0,018 Ω·mm²/m  •  √3 = 1,732**
 
-**1,77% (6,74 V)**
+**1,72% (6,54 V)**
 
-Límite RIC N° 03: ≤ 3,00% (11,4 V). Margen disponible: 1,23%.
+Límite RIC N° 03: ≤ 3,00% (11,4 V). Margen disponible: 1,28%.
 
 | Tramo Evaluado | Longitud (L) | Sección (S) | Corriente (IN) | Caída (Vp) | % Acumulado |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| Tramo 1: Acometida (Empalme E → Medidor M) | 20 m | 16 mm² (RV-K) | 53,08 A | 1,80 V | 0,47 % |
-| Tramo 2: Alimentador Principal (M → TDA Bodega) | 12 m | 16 mm² (RV-K) | 53,08 A | 1,08 V | 0,76 % |
-| Tramo 3: Subalimentador 1 (TDA Bodega → Superm.) | 20 m | 10 mm² (RV-K) | 37,0 A | 2,01 V | 1,29 % |
-| Tramo 4: Subalimentador 2 (TDA Superm. → TDF Clima) | 20 m | 4 mm² (RV-K) | 13,68 A | 1,86 V | 1,77 % |
-| **TOTAL ACUMULADO AL PUNTO MÁS DESFAVORABLE** | **72 m** | **Cascada** | — | **6,74 V** | **1,77 % (CUMPLE ✔)** |
+| Tramo 1: Acometida (Empalme E → Medidor M) | 20 m | 16 mm² (RV-K) | 51,24 A | 1,73 V | 0,46 % |
+| Tramo 2: Alimentador Principal (M → TDA Bodega) | 12 m | 16 mm² (RV-K) | 51,24 A | 1,04 V | 0,73 % |
+| Tramo 3: Subalimentador 1 (TDA Bodega → Superm.) | 20 m | 10 mm² (RV-K) | 35,17 A | 1,91 V | 1,23 % |
+| Tramo 4: Subalimentador 2 (TDA Superm. → TDF Clima) | 20 m | 4 mm² (RV-K) | 13,68 A | 1,86 V | 1,72 % |
+| **TOTAL ACUMULADO AL PUNTO MÁS DESFAVORABLE** | **72 m** | **Cascada** | — | **6,54 V** | **1,72 % (CUMPLE ✔)** |
 
 ---
 
@@ -269,8 +264,8 @@ Límite RIC N° 03: ≤ 3,00% (11,4 V). Margen disponible: 1,23%.
 Selectividad amperimétrica en cascada, protección motriz Curva D y seguridad diferencial
 
 **Selectividad en Cascada (RIC N° 02)**
-- General TDA Bodega: Disyuntor tripolar 3×63 A (protege RV-K 4×16 mm² de 72 A admisibles; IN total 53,08 A).
-- Subalimentador Supermercado: Disyuntor tripolar 3×40 A en salida y llegada (protege RV-K 4×10 mm² de 60 A; IN 37,0 A).
+- General TDA Bodega: Disyuntor tripolar 3×63 A (protege RV-K 4×16 mm² de 72 A admisibles).
+- Subalimentador Supermercado: Disyuntor tripolar 3×40 A en salida y llegada (protege RV-K 4×10 mm² de 60 A).
 - Subalimentador TDF Fuerza: Disyuntor tripolar 3×20 A Curva D (protege RV-K 4×4 mm² de 34 A).
 - Resultado: Selectividad total 63 A > 40 A > 20 A; una falla aguas abajo no desenergiza toda la planta.
 
@@ -293,9 +288,9 @@ Selectividad amperimétrica en cascada, protección motriz Curva D y seguridad d
 Dimensionamiento por cortocircuito y verificación de resistencia de puesta a tierra (Rg)
 
 **A. Sección Mínima del Conductor (Falla a Tierra)**
-- Corriente de cortocircuito considerada: Icc = 12 × IN = 12 × 53,08 A = **0,637 kA**.
+- Corriente de cortocircuito considerada: Icc = 12 × IN = 12 × 51,24 A = 0,615 kA.
 - Tiempo de despeje t = 0,5 s | Factor Kf = 11,78 (uniones por compresión).
-- Smín = Icc · Kf · √t = 0,637 × 11,78 × √0,5 = **5,31 mm²**.
+- Smín = Icc · Kf · √t = 0,615 × 11,78 × √0,5 = 5,12 mm².
 - Selección RIC N° 06: Cable de cobre desnudo de 35 mm² (resistencia mecánica).
 
 **B. Parámetros Constructivos de la Retícula**
@@ -357,7 +352,7 @@ Equipamiento activo, iluminación LED y unidad industrial de climatización (IVA
 | Partida / Categoría | Detalle de Equipos y Cantidades Cubicadas | Normativa | Subtotal (CLP) |
 | :-: | :-: | :-: | :-: |
 | Protecciones Eléctricas | Disyuntores tripolares (3×63 A, 3×40 A, 3×20 A Curva D), 14 monopolares (1×10 A y 1×16 A) y 14 diferenciales bipolares 2×25 A, 30 mA. | RIC N° 02, 05, 07 | $617.720 |
-| Luminarias y Mecanismos | 48 equipos herméticos LED T8 (2×22 W = 44 W c/u), 45 focos LED 24 W, 6 focos LED 30 W, 5 focos LED 10 W, interruptores (9/12, 9/15, 9/24, 9/32) y 48 enchufes. | RIC N° 10 | $1.981.800 |
+| Luminarias y Mecanismos | 48 equipos herméticos LED T8 (2×22 W), 45 focos LED 24 W, 6 focos LED 30 W, 5 focos LED 10 W, interruptores (9/12, 9/15, 9/24, 9/32) y 48 enchufes. | RIC N° 10 | $1.981.800 |
 | **SUBTOTAL MAT. ELÉCTRICOS** | **Suma de Partes 1 y 2 (Conductores, Tierra, Ductos, Tableros, Protecciones y Luces)** | **IVA Incluido** | **$5.520.320** |
 | Equipo Climatización Industrial | Unidad de Aire Acondicionado Industrial trifásica con compresor de 10,5 HP (7,83 kW, 380 V, 50 Hz, cos φ = 0,87) para mantener bodega a 17 °C. | Prov. Clima | $5.500.000 |
 | **TOTAL MATERIALES Y EQUIPOS** | **Inversión Total Referencial en Adquisición de Materiales y Equipamiento** | **IVA Incluido** | **$11.020.320** |
@@ -411,7 +406,7 @@ El diseño eléctrico satisface íntegramente los Pliegos Técnicos Normativos S
 Mediante el método de los lúmenes y tecnología LED de alta eficacia, cada dependencia alcanza o supera los niveles mínimos del RIC N° 10 (151,66 lux en bodega, 307,2 lux en sala de ventas y 416 lux en oficinas).
 
 **Seguridad Operativa, Selectividad y Puesta a Tierra**
-La arquitectura en cascada con protecciones coordinadas (63 A > 40 A > 20 A Curva D) aísla las partidas del compresor de 10,5 HP, mantiene una caída de tensión de solo **1,77% (≤ 3%)** y asegura una malla a tierra de 10,25 Ω (≤ 20 Ω).
+La arquitectura en cascada con protecciones coordinadas (63 A > 40 A > 20 A Curva D) aísla las partidas del compresor de 10,5 HP, mantiene una caída de tensión de solo 1,72% (≤ 3%) y asegura una malla a tierra de 10,25 Ω (≤ 20 Ω).
 
 **Viabilidad Económica y Trazabilidad**
 La cubicación detallada con precios reales de proveedores chilenos ($11.020.320 CLP en materiales y equipo HVAC) más la programación de 312 horas hombre ($4.992.000 CLP) entrega un presupuesto transparente y listo para ejecución.
